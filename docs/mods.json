@@ -1,14 +1,18 @@
 {
   "format": 2,
-  "packVersion": "2026.12.01.1",
+  "packVersion": "2026.12.01.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
     "minVersion": "1.2.0",
     "download": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/latest",
-    "latest": "1.3.6",
-    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.3.6/KabunushiLauncher.exe",
-    "sha256": "c5221eae5495965544e42d10bbc3e1fc307c4cf71d771e29d3a905b73e9cd2b7"
+    "latest": "1.3.7",
+    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.3.7/KabunushiLauncher.exe",
+    "sha256": "c657f2c8034ee1a04bcc6b6907b8d9153778c00078dcb90975508fc3a69911cd",
+    "notes": [
+      "ランチャーの更新を、開いたときに知らせるようにしました。「更新する」を選ぶまで入れ替えません",
+      "「あとで」を選んでもそのまま遊べます。ホームからいつでも更新できます"
+    ]
   },
   "mods": [
     {
