@@ -1,17 +1,20 @@
 {
   "format": 2,
-  "packVersion": "2026.12.17.1",
+  "packVersion": "2026.12.17.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
     "minVersion": "1.2.0",
     "download": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/latest",
-    "latest": "1.4.0",
-    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.4.0/KabunushiLauncher.exe",
-    "sha256": "58ad45882d8dfdc6e9ac36f089b154e7809bb262c1ec3a63b0dffd7865cdd76b",
+    "latest": "1.4.1",
+    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.4.1/KabunushiLauncher.exe",
+    "sha256": "e2fcbca2e785facc9a4d773494327328c4a9211688ff29e69df1a32ea6659587",
     "notes": [
-      "Mod の更新があったとき、どの Mod が何から何に変わったかと、変わったことをホームに出すようにしました",
-      "ゲームの中で Mod の更新のお知らせから「更新して起動」を押すと、ゲームを閉じて Mod をそろえ、そのまま起動します"
+      "ランチャーを 1 つしか開かないようにしました。もう開いているときは、その窓が前に出ます",
+      "Mod の更新が途中で止まっても、同じ Mod が 2 つ並んでゲームが起動しなくなることがないようにしました",
+      "ほかのランチャーの Minecraft のフォルダ（ワールドなど）を、構成の置き場所にしたり消したりしないようにしました",
+      "アンインストールで、ランチャー本体のフォルダが残っていたのを直しました",
+      "準備中の進み具合の表示（帯）が見切れたり、行ったり来たりしていたのを直しました"
     ]
   },
   "mods": [
