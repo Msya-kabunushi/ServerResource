@@ -1,20 +1,38 @@
 {
   "format": 2,
-  "packVersion": "2026.12.01.2",
+  "packVersion": "2026.12.17.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
     "minVersion": "1.2.0",
     "download": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/latest",
-    "latest": "1.3.7",
-    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.3.7/KabunushiLauncher.exe",
-    "sha256": "c657f2c8034ee1a04bcc6b6907b8d9153778c00078dcb90975508fc3a69911cd",
+    "latest": "1.4.0",
+    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.4.0/KabunushiLauncher.exe",
+    "sha256": "58ad45882d8dfdc6e9ac36f089b154e7809bb262c1ec3a63b0dffd7865cdd76b",
     "notes": [
-      "ランチャーの更新を、開いたときに知らせるようにしました。「更新する」を選ぶまで入れ替えません",
-      "「あとで」を選んでもそのまま遊べます。ホームからいつでも更新できます"
+      "Mod の更新があったとき、どの Mod が何から何に変わったかと、変わったことをホームに出すようにしました",
+      "ゲームの中で Mod の更新のお知らせから「更新して起動」を押すと、ゲームを閉じて Mod をそろえ、そのまま起動します"
     ]
   },
   "mods": [
+    {
+      "id": "combatplus",
+      "name": "CombatPlus クライアント",
+      "fileName": "CombatPlusClient-0.125.0.jar",
+      "version": "0.125.0",
+      "url": "https://github.com/Msya-kabunushi/CombatPlusClient-Public/releases/download/v0.125.0/CombatPlusClient-0.125.0.jar",
+      "sha256": "4b111919c1dae92a59d020d2d7d3a21343e21247b23303555bb1f7ccfe6dd847",
+      "size": 9059885,
+      "required": true,
+      "description": "",
+      "requires": [
+        "fabric-api",
+        "kabucostume"
+      ],
+      "notes": [
+        "新しく入る戦闘の Mod です。武器の操作、ロックオン、スタミナ、戦闘中の表示とカメラを受け持ちます"
+      ]
+    },
     {
       "id": "distanthorizons",
       "name": "Distant Horizons",
@@ -28,45 +46,72 @@
       "requires": []
     },
     {
-      "id": "kabunushiambient",
-      "name": "Kabunushi Ambient",
-      "fileName": "KabunushiAmbient-0.19.3.jar",
-      "version": "0.19.3",
-      "url": "https://github.com/Msya-kabunushi/KabunushiAmbient-Public/releases/download/v0.19.3/KabunushiAmbient-0.19.3.jar",
-      "sha256": "bda9212b20ca6bbd42222d9fac478ea8bd5d18154407d740ef02f0a31f57d5f3",
-      "size": 2085186,
+      "id": "kabucostume",
+      "name": "KabuCostume",
+      "fileName": "KabuCostume-0.7.0.jar",
+      "version": "0.7.0",
+      "url": "https://github.com/Msya-kabunushi/KabuCostume-Public/releases/download/v0.7.0/KabuCostume-0.7.0.jar",
+      "sha256": "8be43e657073ac74c5d22bc78c294a69bfc7b9aec7f834e3fd0ac8b168509c28",
+      "size": 307055,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
+      ],
+      "notes": [
+        "新しく入る見た目の Mod です。衣装、技の演出、敵の体の動き、武器を構えたときの体の動きなどを描きます"
+      ]
+    },
+    {
+      "id": "kabunushiambient",
+      "name": "Kabunushi Ambient",
+      "fileName": "KabunushiAmbient-0.19.4.jar",
+      "version": "0.19.4",
+      "url": "https://github.com/Msya-kabunushi/KabunushiAmbient-Public/releases/download/v0.19.4/KabunushiAmbient-0.19.4.jar",
+      "sha256": "bb899285fe50cc8ce9b61eb2e0fafcb5f0706174c2708cf7a477967f07256d35",
+      "size": 2085575,
+      "required": true,
+      "description": "",
+      "requires": [
+        "fabric-api"
+      ],
+      "notes": [
+        "鳥の声が耳元で聞こえすぎないようにしました"
       ]
     },
     {
       "id": "kabunushiclient",
       "name": "株主クライアントMOD",
-      "fileName": "KabunushiClient-3.10.0.jar",
-      "version": "3.10.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.10.0/KabunushiClient-3.10.0.jar",
-      "sha256": "bb691e4e3ac9f837d035d7afcc0cdea80ec01964f2a3b709852a60e6439986cd",
-      "size": 14329836,
+      "fileName": "KabunushiClient-3.13.0.jar",
+      "version": "3.13.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.13.0/KabunushiClient-3.13.0.jar",
+      "sha256": "be36d2416aea35d6d7cacaebf0caff04543287aeb6dfacd4af099bac675623ae",
+      "size": 14309085,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
+      ],
+      "notes": [
+        "衣装の見た目は、一緒に入る KabuCostume が描くようになりました（キーと機能はそのまま）",
+        "Mod の更新があると、タイトル画面で知らせるようにしました（「更新して起動」でランチャーが Mod をそろえて起動します）"
       ]
     },
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.37.0.jar",
-      "version": "0.37.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.37.0/KabunushiPhone-0.37.0.jar",
-      "sha256": "7f9a1247e5f096c8cb640e15124272ce464c9a1fb59ffaaf100ac0003e191aa7",
-      "size": 325454,
+      "fileName": "KabunushiPhone-0.38.0.jar",
+      "version": "0.38.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.38.0/KabunushiPhone-0.38.0.jar",
+      "sha256": "e2741dafba67323d287ad435a25e87355c54e26c349540c32910547d730e7a50",
+      "size": 325618,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
+      ],
+      "notes": [
+        "スマホを手に持っていなくても、持ち物にあればライトを使えるようにしました（既定は X キー）"
       ]
     },
     {
