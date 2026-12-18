@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.17.2",
+  "packVersion": "2026.12.18.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -39,14 +39,17 @@
     {
       "id": "distanthorizons",
       "name": "Distant Horizons",
-      "fileName": "DistantHorizons-fabric-3.3.4-kabu.17-1.20.4.jar",
-      "version": "3.3.4-kabu.17",
-      "url": "https://github.com/Msya-kabunushi/distant-horizons/releases/download/v3.3.4-kabu.17/DistantHorizons-fabric-3.3.4-kabu.17-1.20.4.jar",
-      "sha256": "622f4d91aaf6f2e152bddff3b0a265a044229cf13b590235bc2b4f133f0c76b8",
-      "size": 27195439,
+      "fileName": "DistantHorizons-fabric-3.3.4-kabu.18-1.20.4.jar",
+      "version": "3.3.4-kabu.18",
+      "url": "https://github.com/Msya-kabunushi/distant-horizons/releases/download/v3.3.4-kabu.18/DistantHorizons-fabric-3.3.4-kabu.18-1.20.4.jar",
+      "sha256": "e46e06df11e552d95739f68a1f74a67cdcdb404ec2472105de22352c766d90af",
+      "size": 27196354,
       "required": true,
       "description": "",
-      "requires": []
+      "requires": [],
+      "notes": [
+        "サーバーに断られた場所を何度も要求し直して、ログがあふれていたのを直しました"
+      ]
     },
     {
       "id": "kabucostume",
@@ -103,18 +106,18 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.38.0.jar",
-      "version": "0.38.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.38.0/KabunushiPhone-0.38.0.jar",
-      "sha256": "e2741dafba67323d287ad435a25e87355c54e26c349540c32910547d730e7a50",
-      "size": 325618,
+      "fileName": "KabunushiPhone-0.39.0.jar",
+      "version": "0.39.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.39.0/KabunushiPhone-0.39.0.jar",
+      "sha256": "cc1255964711a7d23eaaced66ad7edec399c77849a3a2097cbbbeea8710f37d8",
+      "size": 326664,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "スマホを手に持っていなくても、持ち物にあればライトを使えるようにしました（既定は X キー）"
+        "株アプリの細かい表示（平均取得単価・購入ごとの内訳・会社の説明の続き）を畳み、要点だけ出すようにしました"
       ]
     },
     {
