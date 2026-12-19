@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.18.1",
+  "packVersion": "2026.12.19.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -106,18 +106,18 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.39.0.jar",
-      "version": "0.39.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.39.0/KabunushiPhone-0.39.0.jar",
-      "sha256": "cc1255964711a7d23eaaced66ad7edec399c77849a3a2097cbbbeea8710f37d8",
-      "size": 326664,
+      "fileName": "KabunushiPhone-0.40.0.jar",
+      "version": "0.40.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.40.0/KabunushiPhone-0.40.0.jar",
+      "sha256": "4e3bf7593184c6ff5debaa371eb9b32dc52182a1be9d227614fe8493fe1a07f8",
+      "size": 336363,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "株アプリの細かい表示（平均取得単価・購入ごとの内訳・会社の説明の続き）を畳み、要点だけ出すようにしました"
+        "ニュースアプリが使えるようになりました（サーバーのお知らせ記事を読めます。まだ読んでいない数をアイコンに出します）"
       ]
     },
     {
