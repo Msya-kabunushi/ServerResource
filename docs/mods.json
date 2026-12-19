@@ -1,20 +1,16 @@
 {
   "format": 2,
-  "packVersion": "2026.12.19.1",
+  "packVersion": "2026.12.19.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
     "minVersion": "1.2.0",
     "download": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/latest",
-    "latest": "1.4.1",
-    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.4.1/KabunushiLauncher.exe",
-    "sha256": "e2fcbca2e785facc9a4d773494327328c4a9211688ff29e69df1a32ea6659587",
+    "latest": "1.4.2",
+    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.4.2/KabunushiLauncher.exe",
+    "sha256": "1fd16242ec335013f1a65e64abd0b93e9d84f4a8a6d8c973fc646f8a69af110a",
     "notes": [
-      "ランチャーを 1 つしか開かないようにしました。もう開いているときは、その窓が前に出ます",
-      "Mod の更新が途中で止まっても、同じ Mod が 2 つ並んでゲームが起動しなくなることがないようにしました",
-      "ほかのランチャーの Minecraft のフォルダ（ワールドなど）を、構成の置き場所にしたり消したりしないようにしました",
-      "アンインストールで、ランチャー本体のフォルダが残っていたのを直しました",
-      "準備中の進み具合の表示（帯）が見切れたり、行ったり来たりしていたのを直しました"
+      "「Minecraftを起動」を続けて押しても、何度も起動しないようにしました（起動してから立ち上がるまでと、遊んでいる間は押せません）"
     ]
   },
   "mods": [
@@ -39,16 +35,16 @@
     {
       "id": "distanthorizons",
       "name": "Distant Horizons",
-      "fileName": "DistantHorizons-fabric-3.3.4-kabu.18-1.20.4.jar",
-      "version": "3.3.4-kabu.18",
-      "url": "https://github.com/Msya-kabunushi/distant-horizons/releases/download/v3.3.4-kabu.18/DistantHorizons-fabric-3.3.4-kabu.18-1.20.4.jar",
-      "sha256": "e46e06df11e552d95739f68a1f74a67cdcdb404ec2472105de22352c766d90af",
-      "size": 27196354,
+      "fileName": "DistantHorizons-fabric-3.3.4-kabu.19-1.20.4.jar",
+      "version": "3.3.4-kabu.19",
+      "url": "https://github.com/Msya-kabunushi/distant-horizons/releases/download/v3.3.4-kabu.19/DistantHorizons-fabric-3.3.4-kabu.19-1.20.4.jar",
+      "sha256": "b52f38322b55ae9330a5de35e983120118498c1f1c341678527f95948806996b",
+      "size": 27196669,
       "required": true,
       "description": "",
       "requires": [],
       "notes": [
-        "サーバーに断られた場所を何度も要求し直して、ログがあふれていたのを直しました"
+        "マップの外など、サーバーに断られた場所のログが大量に出ていたのを、1 分に 1 行にまとめました"
       ]
     },
     {
