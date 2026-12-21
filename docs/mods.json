@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.19.2",
+  "packVersion": "2026.12.20.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -84,19 +84,18 @@
     {
       "id": "kabunushiclient",
       "name": "株主クライアントMOD",
-      "fileName": "KabunushiClient-3.13.0.jar",
-      "version": "3.13.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.13.0/KabunushiClient-3.13.0.jar",
-      "sha256": "be36d2416aea35d6d7cacaebf0caff04543287aeb6dfacd4af099bac675623ae",
-      "size": 14309085,
+      "fileName": "KabunushiClient-3.13.1.jar",
+      "version": "3.13.1",
+      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.13.1/KabunushiClient-3.13.1.jar",
+      "sha256": "90c0afe689d07ff1fca1c16ae87d97b8705ca0ea9c61baf194c31142dec7318a",
+      "size": 14310364,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "衣装の見た目は、一緒に入る KabuCostume が描くようになりました（キーと機能はそのまま）",
-        "Mod の更新があると、タイトル画面で知らせるようにしました（「更新して起動」でランチャーが Mod をそろえて起動します）"
+        "一部の GPU で、壁のまわりに前の画面が焼き付いたような模様が出ることがあったのを直し、壁の霧の描画を軽くしました"
       ]
     },
     {
