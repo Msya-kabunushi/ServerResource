@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.20.1",
+  "packVersion": "2026.12.21.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -84,18 +84,18 @@
     {
       "id": "kabunushiclient",
       "name": "株主クライアントMOD",
-      "fileName": "KabunushiClient-3.13.1.jar",
-      "version": "3.13.1",
-      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.13.1/KabunushiClient-3.13.1.jar",
-      "sha256": "90c0afe689d07ff1fca1c16ae87d97b8705ca0ea9c61baf194c31142dec7318a",
-      "size": 14310364,
+      "fileName": "KabunushiClient-3.13.2.jar",
+      "version": "3.13.2",
+      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.13.2/KabunushiClient-3.13.2.jar",
+      "sha256": "5dee0b8e4d4163241c3f1d8fbdcfe507548556c49ac3fd75d9a18168cdc32c13",
+      "size": 14310876,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "一部の GPU で、壁のまわりに前の画面が焼き付いたような模様が出ることがあったのを直し、壁の霧の描画を軽くしました"
+        "3.13.1 で壁の霧が出ず雲の粒になっていたのを直し、壁の霧の描画を軽くしました"
       ]
     },
     {
