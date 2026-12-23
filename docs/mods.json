@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.23.1",
+  "packVersion": "2026.12.23.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -50,18 +50,18 @@
     {
       "id": "kabucostume",
       "name": "KabuCostume",
-      "fileName": "KabuCostume-0.7.0.jar",
-      "version": "0.7.0",
-      "url": "https://github.com/Msya-kabunushi/KabuCostume-Public/releases/download/v0.7.0/KabuCostume-0.7.0.jar",
-      "sha256": "8be43e657073ac74c5d22bc78c294a69bfc7b9aec7f834e3fd0ac8b168509c28",
-      "size": 307055,
+      "fileName": "KabuCostume-0.7.1.jar",
+      "version": "0.7.1",
+      "url": "https://github.com/Msya-kabunushi/KabuCostume-Public/releases/download/v0.7.1/KabuCostume-0.7.1.jar",
+      "sha256": "033d3be8917cf97399f67179742a11234f0f39ee9daf54aefebf5055410420f9",
+      "size": 307207,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "新しく入る見た目の Mod です。衣装、技の演出、敵の体の動き、武器を構えたときの体の動きなどを描きます"
+        "武器を持っていないとき、近くで武器を構えている人がいると、自分の腕がその人の動きにつられて動いていたのを直しました"
       ]
     },
     {
