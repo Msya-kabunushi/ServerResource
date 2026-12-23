@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.23.2",
+  "packVersion": "2026.12.24.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -101,18 +101,18 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.41.0.jar",
-      "version": "0.41.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.41.0/KabunushiPhone-0.41.0.jar",
-      "sha256": "ed1775adbab5251add2028159dc64d6359ea78c59285d124297e7e8f9ae776b9",
-      "size": 368941,
+      "fileName": "KabunushiPhone-0.47.0.jar",
+      "version": "0.47.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.47.0/KabunushiPhone-0.47.0.jar",
+      "sha256": "2a56eb3ceeeb89062ad3cc0cdc06545414029062512da8264a5e0a69356985cb",
+      "size": 488261,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "設定に「送金を受け取らない」「ほかの人が話したときの音」（チャットの効果音の大きさ）「入退出をチャットに出す」（入退出は既定で出しません）を足しました。設定の画面は項目が多くなったので、ホイールでスクロールできます。全体（掲示板）はみんなで話すチャットの形になり、メッセージにカーソルを合わせて出る矢印から引用つきで返信できます。通知から投稿を開くと、チャットをその投稿までさかのぼって出します。フレンドを招待してグループチャットを作れるようになりました（メッセージの一覧の「＋ グループを作る」から）。グループの画面の「通話」でメンバーとボイスチャットができます"
+        "スマホを開くとロック画面から始まり（5 分さわらないとロック。設定で切れます）、上の帯を下ろすと通知センターが出ます。手に持っているだけでも今の画面が映ります。カメラのアプリを足しました（縦・横、ズーム、明るさ、フィルター、セルフタイマー、インカメ。写真は screenshots フォルダに保存）。ロック画面の右下からもすぐ開けます。ゲームのアプリを足し、釣りのメニュー（ショップ・売却・装備・図鑑・ランキング）をスマホで開けるようにしました。実績はプロフィールの「実績」から開きます。ライトのアプリはなくし、通知センターとロック画面の左下から点けるようにしました"
       ]
     },
     {
