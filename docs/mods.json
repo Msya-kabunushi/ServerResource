@@ -1,17 +1,20 @@
 {
   "format": 2,
-  "packVersion": "2026.12.26.1",
+  "packVersion": "2026.12.26.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
     "minVersion": "1.2.0",
     "download": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/latest",
-    "latest": "1.4.2",
-    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.4.2/KabunushiLauncher.exe",
-    "sha256": "1fd16242ec335013f1a65e64abd0b93e9d84f4a8a6d8c973fc646f8a69af110a",
+    "latest": "1.5.0",
+    "url": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.5.0/KabunushiLauncher.exe",
+    "sha256": "a5da53b57dfacead142a41e8e56d3ebf9be66bf12f75155c38599a88fc98d3f1",
     "notes": [
-      "「Minecraftを起動」を続けて押しても、何度も起動しないようにしました（起動してから立ち上がるまでと、遊んでいる間は押せません）"
-    ]
+      "Mac でも使えるようになりました（Mac では、ボイスチャットのマイクを使うために Prism Launcher で起動します）",
+      "Mac 版も、新しい版が出ると自動で更新します"
+    ],
+    "macUrl": "https://github.com/Msya-kabunushi/KabunushiLauncher-Public/releases/download/v1.5.0/KabunushiLauncher-mac.zip",
+    "macSha256": "a1d2d9b097f3dc755c3605600db7f547a1ac684b6e14a5b2933349efbe25e02b"
   },
   "mods": [
     {
