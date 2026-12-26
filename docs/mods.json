@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.24.1",
+  "packVersion": "2026.12.26.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -35,16 +35,16 @@
     {
       "id": "distanthorizons",
       "name": "Distant Horizons",
-      "fileName": "DistantHorizons-fabric-3.3.4-kabu.19-1.20.4.jar",
-      "version": "3.3.4-kabu.19",
-      "url": "https://github.com/Msya-kabunushi/distant-horizons/releases/download/v3.3.4-kabu.19/DistantHorizons-fabric-3.3.4-kabu.19-1.20.4.jar",
-      "sha256": "b52f38322b55ae9330a5de35e983120118498c1f1c341678527f95948806996b",
-      "size": 27196669,
+      "fileName": "DistantHorizons-fabric-3.3.4-kabu.21-1.20.4.jar",
+      "version": "3.3.4-kabu.21",
+      "url": "https://github.com/Msya-kabunushi/distant-horizons/releases/download/v3.3.4-kabu.21/DistantHorizons-fabric-3.3.4-kabu.21-1.20.4.jar",
+      "sha256": "3a1c51dc28710ecc2449c9a16e7bdec6830bbb09b2683952e74a7a603155bdd7",
+      "size": 27198214,
       "required": true,
       "description": "",
       "requires": [],
       "notes": [
-        "マップの外など、サーバーに断られた場所のログが大量に出ていたのを、1 分に 1 行にまとめました"
+        "Mac でサーバーに入った直後にゲームが落ちることがあったのを直しました。Replay Mod で録画を見返すときも、株主鯖で読み込んだ遠くの景色が見えるようにしました"
       ]
     },
     {
@@ -84,18 +84,18 @@
     {
       "id": "kabunushiclient",
       "name": "株主クライアントMOD",
-      "fileName": "KabunushiClient-3.13.2.jar",
-      "version": "3.13.2",
-      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.13.2/KabunushiClient-3.13.2.jar",
-      "sha256": "5dee0b8e4d4163241c3f1d8fbdcfe507548556c49ac3fd75d9a18168cdc32c13",
-      "size": 14310876,
+      "fileName": "KabunushiClient-3.14.0.jar",
+      "version": "3.14.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiClient-Public/releases/download/v3.14.0/KabunushiClient-3.14.0.jar",
+      "sha256": "50beec3da16a96bb99ad4d89cd0c9f52252865f07f2dffad7106a633a42f5dd7",
+      "size": 14312650,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "3.13.1 で壁の霧が出ず雲の粒になっていたのを直し、壁の霧の描画を軽くしました"
+        "Replay Mod で録画を見返すとき、カメラが壁に押し戻されないようにしました"
       ]
     },
     {
@@ -221,6 +221,21 @@
       "requires": []
     },
     {
+      "id": "replaymod",
+      "name": "Replay Mod",
+      "fileName": "replaymod-1.20.4-2.6.23.jar",
+      "version": "1.20.4-2.6.23",
+      "url": "https://cdn.modrinth.com/data/Nv2fQJo5/versions/hrlr9DkQ/replaymod-1.20.4-2.6.23.jar",
+      "sha256": "0ad2c3cb0c4e81b3bb064099da579b3099f4e2e80cfb322b1789bb2ede463ff6",
+      "size": 14804940,
+      "required": false,
+      "description": "遊んでいる様子を録画して、あとから自由なカメラで見返したり、動画に書き出したりできます。録画はポーズ画面の「Start Recording」で始めます（自動では録画しません）。見返すときはタイトル画面の丸い矢印のボタンを押します。動画の書き出しには ffmpeg が要ります",
+      "requires": [],
+      "notes": [
+        "新しく選べる Mod です（ランチャーの Mod のタブで入れます）。遊んでいる様子を録画して、あとから自由なカメラで見返したり、動画に書き出したりできます"
+      ]
+    },
+    {
       "id": "sodium",
       "name": "Sodium",
       "fileName": "sodium-fabric-0.5.8mc1.20.4.jar",
@@ -245,7 +260,14 @@
       "requires": []
     }
   ],
-  "configs": [],
+  "configs": [
+    {
+      "path": "config/replaymod.json",
+      "url": "https://msya-kabunushi.github.io/ServerResource/configs/config/replaymod.json",
+      "sha256": "15a63ee1fcf674adc97a8f5e465095807a5d31b3dc46a908c8d2a8d2a0f3f3f9",
+      "overwrite": false
+    }
+  ],
   "options": {
     "joinedFirstServer": "true",
     "lang": "ja_jp",
