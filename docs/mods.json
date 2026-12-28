@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.26.3",
+  "packVersion": "2026.12.28.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -251,6 +251,10 @@
   "configs": [],
   "options": {
     "joinedFirstServer": "true",
+    "key_iris.keybind.reload": "key.keyboard.unknown",
+    "key_iris.keybind.shaderPackSelection": "key.keyboard.unknown",
+    "key_iris.keybind.toggleShaders": "key.keyboard.unknown",
+    "key_iris.keybind.wireframe": "key.keyboard.unknown",
     "lang": "ja_jp",
     "onboardAccessibility": "false",
     "renderDistance": "12",
