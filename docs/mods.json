@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.28.1",
+  "packVersion": "2026.12.29.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -104,18 +104,18 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.47.0.jar",
-      "version": "0.47.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.47.0/KabunushiPhone-0.47.0.jar",
-      "sha256": "2a56eb3ceeeb89062ad3cc0cdc06545414029062512da8264a5e0a69356985cb",
-      "size": 488261,
+      "fileName": "KabunushiPhone-0.86.0.jar",
+      "version": "0.86.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.86.0/KabunushiPhone-0.86.0.jar",
+      "sha256": "8ab1e377dee2ce0b7c2c79d97a692d9864407b42cc0c2da7baf4daaef31bc040",
+      "size": 567237,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "スマホを開くとロック画面から始まり（5 分さわらないとロック。設定で切れます）、上の帯を下ろすと通知センターが出ます。手に持っているだけでも今の画面が映ります。カメラのアプリを足しました（縦・横、ズーム、明るさ、フィルター、セルフタイマー、インカメ。写真は screenshots フォルダに保存）。ロック画面の右下からもすぐ開けます。ゲームのアプリを足し、釣りのメニュー（ショップ・売却・装備・図鑑・ランキング）をスマホで開けるようにしました。実績はプロフィールの「実績」から開きます。ライトのアプリはなくし、通知センターとロック画面の左下から点けるようにしました"
+        "採掘ゲームをスマホだけで遊べるようになりました（ツールの強化、エリアの解放、スキルツリー、転生、覚醒、自動採掘、自分の記録）。スキルツリーは地図のように動かして拡大でき、買うときや解放するときは確認が出ます。所持金の表示を整数だけにしました。スマホを開き直したときや手に持っているときも数値がひとりでに新しくなります。エモートの「足を上げる」はなくしました"
       ]
     },
     {
