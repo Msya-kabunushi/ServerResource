@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.29.1",
+  "packVersion": "2026.12.29.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -20,19 +20,19 @@
     {
       "id": "combatplus",
       "name": "CombatPlus クライアント",
-      "fileName": "CombatPlusClient-0.125.0.jar",
-      "version": "0.125.0",
-      "url": "https://github.com/Msya-kabunushi/CombatPlusClient-Public/releases/download/v0.125.0/CombatPlusClient-0.125.0.jar",
-      "sha256": "4b111919c1dae92a59d020d2d7d3a21343e21247b23303555bb1f7ccfe6dd847",
-      "size": 9059885,
+      "fileName": "CombatPlusClient-0.126.0.jar",
+      "version": "0.126.0",
+      "url": "https://github.com/Msya-kabunushi/CombatPlusClient-Public/releases/download/v0.126.0/CombatPlusClient-0.126.0.jar",
+      "sha256": "b604abe2073878cd97b33a2ce54b8e73d9076d02a12f601aec4e89f5f1a91bd1",
+      "size": 9059852,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api",
-        "kabucostume"
+        "kabulib"
       ],
       "notes": [
-        "新しく入る戦闘の Mod です。武器の操作、ロックオン、スタミナ、戦闘中の表示とカメラを受け持ちます"
+        "演出や体の動きを、KabuCostume ではなく KabuLib から使うようにしました。遊び方は変わりません"
       ]
     },
     {
@@ -51,20 +51,74 @@
       ]
     },
     {
-      "id": "kabucostume",
-      "name": "KabuCostume",
-      "fileName": "KabuCostume-0.7.1.jar",
-      "version": "0.7.1",
-      "url": "https://github.com/Msya-kabunushi/KabuCostume-Public/releases/download/v0.7.1/KabuCostume-0.7.1.jar",
-      "sha256": "033d3be8917cf97399f67179742a11234f0f39ee9daf54aefebf5055410420f9",
-      "size": 307207,
+      "id": "kabublocks",
+      "name": "KabuBlocks",
+      "fileName": "KabuBlocks-0.28.0.jar",
+      "version": "0.28.0",
+      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.28.0/KabuBlocks-0.28.0.jar",
+      "sha256": "25c1c1d6c001b422c7524052823b7658064f6f41556fc6a11b6e46f12219a9db",
+      "size": 21383,
+      "required": true,
+      "description": "",
+      "requires": [
+        "fabric-api",
+        "kabulib"
+      ],
+      "notes": [
+        "株主鯖の家具と座席のブロックを足す Mod です。クリエイティブの「株主鯖: 家具」に出ます。サーバーの準備ができると使えるようになります"
+      ]
+    },
+    {
+      "id": "kabulib",
+      "name": "KabuLib",
+      "fileName": "KabuLib-0.28.0.jar",
+      "version": "0.28.0",
+      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.28.0/KabuLib-0.28.0.jar",
+      "sha256": "d797ad20903d4ee7166d689247bf8b2723dfeb0356be783eeeb52a66a2d04c26",
+      "size": 358023,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "武器を持っていないとき、近くで武器を構えている人がいると、自分の腕がその人の動きにつられて動いていたのを直しました"
+        "追加ブロック・乗り物と、演出・敵の動きなどの土台の Mod です。サーバーとバージョンが合わないときは、入る前に日本語で知らせます"
+      ]
+    },
+    {
+      "id": "kabuvehicle",
+      "name": "KabuVehicle",
+      "fileName": "KabuVehicle-0.28.0.jar",
+      "version": "0.28.0",
+      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.28.0/KabuVehicle-0.28.0.jar",
+      "sha256": "767bee9a3ad33371fba5820db298cf045ade186687b4faa1afff3037362093e4",
+      "size": 519754,
+      "required": true,
+      "description": "",
+      "requires": [
+        "fabric-api",
+        "kabulib"
+      ],
+      "notes": [
+        "車・電車・線路・駅の設備を足す Mod です。サーバーの準備ができると使えるようになります"
+      ]
+    },
+    {
+      "id": "kabucostume",
+      "name": "KabuCostume",
+      "fileName": "KabuCostume-0.8.0.jar",
+      "version": "0.8.0",
+      "url": "https://github.com/Msya-kabunushi/KabuCostume-Public/releases/download/v0.8.0/KabuCostume-0.8.0.jar",
+      "sha256": "f03d5d7160de5b9bd44185835b8f6b7f6d90155fc268f99bfc230d7451350358",
+      "size": 28989,
+      "required": true,
+      "description": "",
+      "requires": [
+        "fabric-api",
+        "kabulib"
+      ],
+      "notes": [
+        "衣装だけの Mod になりました。演出や敵の動きなどは、一緒に入る KabuLib が描きます。見た目は変わりません"
       ]
     },
     {
