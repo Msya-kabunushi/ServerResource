@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.29.3",
+  "packVersion": "2026.12.30.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -20,11 +20,11 @@
     {
       "id": "combatplus",
       "name": "CombatPlus クライアント",
-      "fileName": "CombatPlusClient-0.126.0.jar",
-      "version": "0.126.0",
-      "url": "https://github.com/Msya-kabunushi/CombatPlusClient-Public/releases/download/v0.126.0/CombatPlusClient-0.126.0.jar",
-      "sha256": "b604abe2073878cd97b33a2ce54b8e73d9076d02a12f601aec4e89f5f1a91bd1",
-      "size": 9059852,
+      "fileName": "CombatPlusClient-0.127.0.jar",
+      "version": "0.127.0",
+      "url": "https://github.com/Msya-kabunushi/CombatPlusClient-Public/releases/download/v0.127.0/CombatPlusClient-0.127.0.jar",
+      "sha256": "68752d73fc0f8decc7eb861d77e68a762911095bd6f40fb655e30e199b796906",
+      "size": 9497721,
       "required": true,
       "description": "",
       "requires": [
@@ -32,7 +32,7 @@
         "kabulib"
       ],
       "notes": [
-        "演出や体の動きを、KabuCostume ではなく KabuLib から使うようにしました。遊び方は変わりません"
+        "武器・盾・霊薬の見た目をこの Mod に入れました。遊び方は変わりません"
       ]
     },
     {
@@ -53,10 +53,10 @@
     {
       "id": "kabublocks",
       "name": "KabuBlocks",
-      "fileName": "KabuBlocks-0.28.0.jar",
-      "version": "0.28.0",
-      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.28.0/KabuBlocks-0.28.0.jar",
-      "sha256": "25c1c1d6c001b422c7524052823b7658064f6f41556fc6a11b6e46f12219a9db",
+      "fileName": "KabuBlocks-0.33.2.jar",
+      "version": "0.33.2",
+      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.33.2/KabuBlocks-0.33.2.jar",
+      "sha256": "4417f00ef4f1e74678850c530e7c7a30caf94acbadcf33fd11d1c1112d3b993a",
       "size": 21383,
       "required": true,
       "description": "",
@@ -65,34 +65,34 @@
         "kabulib"
       ],
       "notes": [
-        "株主鯖の家具と座席のブロックを足す Mod です。クリエイティブの「株主鯖: 家具」に出ます。サーバーの準備ができると使えるようになります"
+        "KabuLib とバージョンをそろえました。中身は変わりません"
       ]
     },
     {
       "id": "kabulib",
       "name": "KabuLib",
-      "fileName": "KabuLib-0.28.0.jar",
-      "version": "0.28.0",
-      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.28.0/KabuLib-0.28.0.jar",
-      "sha256": "d797ad20903d4ee7166d689247bf8b2723dfeb0356be783eeeb52a66a2d04c26",
-      "size": 358023,
+      "fileName": "KabuLib-0.33.2.jar",
+      "version": "0.33.2",
+      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.33.2/KabuLib-0.33.2.jar",
+      "sha256": "7a4c76ebaa14064eddae2b8ac567916164e396041d40944ed553231654800412",
+      "size": 362804,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "追加ブロック・乗り物と、演出・敵の動きなどの土台の Mod です。サーバーとバージョンが合わないときは、入る前に日本語で知らせます"
+        "敵の体の大きさを変えられるようにし、クリエイティブに「武器」のタブを足しました。サーバーの準備ができると使えるようになります"
       ]
     },
     {
       "id": "kabuvehicle",
       "name": "KabuVehicle",
-      "fileName": "KabuVehicle-0.28.0.jar",
-      "version": "0.28.0",
-      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.28.0/KabuVehicle-0.28.0.jar",
-      "sha256": "767bee9a3ad33371fba5820db298cf045ade186687b4faa1afff3037362093e4",
-      "size": 519754,
+      "fileName": "KabuVehicle-0.33.2.jar",
+      "version": "0.33.2",
+      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.33.2/KabuVehicle-0.33.2.jar",
+      "sha256": "22886429193e08f966e24960353eb09dd9ef5803183552feadb2a815c4332fa6",
+      "size": 624772,
       "required": true,
       "description": "",
       "requires": [
@@ -100,7 +100,7 @@
         "kabulib"
       ],
       "notes": [
-        "車・電車・線路・駅の設備を足す Mod です。サーバーの準備ができると使えるようになります"
+        "電車が坂で歪まなくなり、走行音・ブレーキ・ドアの音が付きました。自動ドアは車体の外側の面に付きます。サーバーの準備ができると使えるようになります"
       ]
     },
     {
