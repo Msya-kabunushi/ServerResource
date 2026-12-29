@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.29.2",
+  "packVersion": "2026.12.29.3",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -158,18 +158,19 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.86.0.jar",
-      "version": "0.86.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.86.0/KabunushiPhone-0.86.0.jar",
-      "sha256": "8ab1e377dee2ce0b7c2c79d97a692d9864407b42cc0c2da7baf4daaef31bc040",
-      "size": 567237,
+      "fileName": "KabunushiPhone-0.87.0.jar",
+      "version": "0.87.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.87.0/KabunushiPhone-0.87.0.jar",
+      "sha256": "287b1a371d7df5d0ecb17fdb9bd9e37cee12d297525a10d1d70d239959db7787",
+      "size": 567218,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "採掘ゲームをスマホだけで遊べるようになりました（ツールの強化、エリアの解放、スキルツリー、転生、覚醒、自動採掘、自分の記録）。スキルツリーは地図のように動かして拡大でき、買うときや解放するときは確認が出ます。所持金の表示を整数だけにしました。スマホを開き直したときや手に持っているときも数値がひとりでに新しくなります。エモートの「足を上げる」はなくしました"
+        "採掘ゲームをスマホだけで遊べるようになりました（ツールの強化、エリアの解放、スキルツリー、転生、覚醒、自動採掘、自分の記録）。スキルツリーは地図のように動かして拡大でき、買うときや解放するときは確認が出ます。所持金の表示を整数だけにしました。スマホを開き直したときや手に持っているときも数値がひとりでに新しくなります。エモートの「足を上げる」はなくしました",
+        "ゲームのアプリで、左上の「戻る」を押してもスマホのホームに戻れず、ゲームの画面と一覧を行き来してしまうのを直しました"
       ]
     },
     {
