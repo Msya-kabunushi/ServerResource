@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.30.3",
+  "packVersion": "2026.12.31.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -53,11 +53,11 @@
     {
       "id": "kabublocks",
       "name": "KabuBlocks",
-      "fileName": "KabuBlocks-0.33.2.jar",
-      "version": "0.33.2",
-      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.33.2/KabuBlocks-0.33.2.jar",
-      "sha256": "4417f00ef4f1e74678850c530e7c7a30caf94acbadcf33fd11d1c1112d3b993a",
-      "size": 21383,
+      "fileName": "KabuBlocks-0.35.0.jar",
+      "version": "0.35.0",
+      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.35.0/KabuBlocks-0.35.0.jar",
+      "sha256": "31c9ea32df719e1dcd085b993e564675746cf300b8274af8a3ccc186af44a597",
+      "size": 887143,
       "required": true,
       "description": "",
       "requires": [
@@ -65,34 +65,34 @@
         "kabulib"
       ],
       "notes": [
-        "KabuLib とバージョンをそろえました。中身は変わりません"
+        "家具・照明・装飾と建材を大きく増やしました。椅子、ソファ、机、台所、ランプ、シャンデリア、時計、テレビ、噴水、自動販売機などのほか、コンクリート・羊毛・方解石の階段と半ブロック、縦向きの階段と半ブロックがあります"
       ]
     },
     {
       "id": "kabulib",
       "name": "KabuLib",
-      "fileName": "KabuLib-0.33.2.jar",
-      "version": "0.33.2",
-      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.33.2/KabuLib-0.33.2.jar",
-      "sha256": "7a4c76ebaa14064eddae2b8ac567916164e396041d40944ed553231654800412",
-      "size": 362804,
+      "fileName": "KabuLib-0.35.0.jar",
+      "version": "0.35.0",
+      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.35.0/KabuLib-0.35.0.jar",
+      "sha256": "74abfa1b24399f941658a1571455f9ac4165abecc779a755f6969b222ac5fab0",
+      "size": 385321,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "敵や武器の見た目を描く仕組みを新しくしました。遊び方は変わりません"
+        "新しい家具・照明・建材に対応しました。椅子やソファは右クリックで座れます。時計の針はゲーム内の時刻に合わせて動きます"
       ]
     },
     {
       "id": "kabuvehicle",
       "name": "KabuVehicle",
-      "fileName": "KabuVehicle-0.33.2.jar",
-      "version": "0.33.2",
-      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.33.2/KabuVehicle-0.33.2.jar",
-      "sha256": "22886429193e08f966e24960353eb09dd9ef5803183552feadb2a815c4332fa6",
-      "size": 624772,
+      "fileName": "KabuVehicle-0.35.0.jar",
+      "version": "0.35.0",
+      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.35.0/KabuVehicle-0.35.0.jar",
+      "sha256": "a0cd3ee376bc591e1f6d42bfb0d86db1de95bb8de6878682008cb29cc5c13cb7",
+      "size": 624777,
       "required": true,
       "description": "",
       "requires": [
@@ -100,7 +100,7 @@
         "kabulib"
       ],
       "notes": [
-        "電車が坂で歪まなくなり、走行音・ブレーキ・ドアの音が付きました"
+        "車で走っているときに、後ろへ引き戻されることがあったのを直しました"
       ]
     },
     {
