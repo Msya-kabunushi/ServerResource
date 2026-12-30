@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.30.2",
+  "packVersion": "2026.12.30.3",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -158,11 +158,11 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.88.0.jar",
-      "version": "0.88.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.88.0/KabunushiPhone-0.88.0.jar",
-      "sha256": "ab13f268c0eb77a1436ee067344384fec70d689a939d4677e9be9a0aa96ae695",
-      "size": 567225,
+      "fileName": "KabunushiPhone-0.89.0.jar",
+      "version": "0.89.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.89.0/KabunushiPhone-0.89.0.jar",
+      "sha256": "435a6eefcbeb14d5792d5cb7310ac251ac91a703828dd46504f2574a0c04b5b8",
+      "size": 567217,
       "required": true,
       "description": "",
       "requires": [
@@ -171,7 +171,7 @@
       "notes": [
         "採掘ゲームをスマホだけで遊べるようになりました（ツールの強化、エリアの解放、スキルツリー、転生、覚醒、自動採掘、自分の記録）。スキルツリーは地図のように動かして拡大でき、買うときや解放するときは確認が出ます。所持金の表示を整数だけにしました。スマホを開き直したときや手に持っているときも数値がひとりでに新しくなります。エモートの「足を上げる」はなくしました",
         "ゲームのアプリで、左上の「戻る」を押してもスマホのホームに戻れず、ゲームの画面と一覧を行き来してしまうのを直しました",
-        "Mac でカメラの画面が真っ黒になることがあったのを直しました"
+        "カメラの画面が真っ黒になることがあったのを直しました"
       ]
     },
     {
