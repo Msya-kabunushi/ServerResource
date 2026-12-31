@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2026.12.31.1",
+  "packVersion": "2027.01.01.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -53,11 +53,11 @@
     {
       "id": "kabublocks",
       "name": "KabuBlocks",
-      "fileName": "KabuBlocks-0.35.0.jar",
-      "version": "0.35.0",
-      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.35.0/KabuBlocks-0.35.0.jar",
-      "sha256": "31c9ea32df719e1dcd085b993e564675746cf300b8274af8a3ccc186af44a597",
-      "size": 887143,
+      "fileName": "KabuBlocks-0.38.0.jar",
+      "version": "0.38.0",
+      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.38.0/KabuBlocks-0.38.0.jar",
+      "sha256": "6950fb33b34a5cdea3ded6cba1dd737c3231f0fc38bb8fc25cff34f2694c751a",
+      "size": 3036972,
       "required": true,
       "description": "",
       "requires": [
@@ -65,34 +65,34 @@
         "kabulib"
       ],
       "notes": [
-        "家具・照明・装飾と建材を大きく増やしました。椅子、ソファ、机、台所、ランプ、シャンデリア、時計、テレビ、噴水、自動販売機などのほか、コンクリート・羊毛・方解石の階段と半ブロック、縦向きの階段と半ブロックがあります"
+        "街の風景と現代の家具のブロックを 500 個以上足しました。時計の針は PC の時刻に合わせて動きます。照明はいつも点いているようになりました。洗面台と噴水の水の色がおかしかったのを直しました"
       ]
     },
     {
       "id": "kabulib",
       "name": "KabuLib",
-      "fileName": "KabuLib-0.35.0.jar",
-      "version": "0.35.0",
-      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.35.0/KabuLib-0.35.0.jar",
-      "sha256": "74abfa1b24399f941658a1571455f9ac4165abecc779a755f6969b222ac5fab0",
-      "size": 385321,
+      "fileName": "KabuLib-0.38.0.jar",
+      "version": "0.38.0",
+      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.38.0/KabuLib-0.38.0.jar",
+      "sha256": "3ba62a7b8b3a08d2bdf847654621d9cd23a272f897e504451b75e2463c0cf63a",
+      "size": 391683,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "新しい家具・照明・建材に対応しました。椅子やソファは右クリックで座れます。時計の針はゲーム内の時刻に合わせて動きます"
+        "追加されたブロックと乗り物に対応しました。遊び方は変わりません"
       ]
     },
     {
       "id": "kabuvehicle",
       "name": "KabuVehicle",
-      "fileName": "KabuVehicle-0.35.0.jar",
-      "version": "0.35.0",
-      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.35.0/KabuVehicle-0.35.0.jar",
-      "sha256": "a0cd3ee376bc591e1f6d42bfb0d86db1de95bb8de6878682008cb29cc5c13cb7",
-      "size": 624777,
+      "fileName": "KabuVehicle-0.38.0.jar",
+      "version": "0.38.0",
+      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.38.0/KabuVehicle-0.38.0.jar",
+      "sha256": "f53deeb78b2f14ae7d43243402959929512a9718890ab9c7e166800322981b3f",
+      "size": 707579,
       "required": true,
       "description": "",
       "requires": [
@@ -100,7 +100,7 @@
         "kabulib"
       ],
       "notes": [
-        "車で走っているときに、後ろへ引き戻されることがあったのを直しました"
+        "バイクとエレベーターを足しました。車のエンジン音とブレーキ音を新しくしました。自動ドアや引き戸が滑らかに開け閉めします。電車とエレベーターのドアは、間に人がいると閉まらず開き直します"
       ]
     },
     {
