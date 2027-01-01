@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2027.01.01.1",
+  "packVersion": "2027.01.01.2",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -53,11 +53,11 @@
     {
       "id": "kabublocks",
       "name": "KabuBlocks",
-      "fileName": "KabuBlocks-0.38.0.jar",
-      "version": "0.38.0",
-      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.38.0/KabuBlocks-0.38.0.jar",
-      "sha256": "6950fb33b34a5cdea3ded6cba1dd737c3231f0fc38bb8fc25cff34f2694c751a",
-      "size": 3036972,
+      "fileName": "KabuBlocks-0.40.0.jar",
+      "version": "0.40.0",
+      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.40.0/KabuBlocks-0.40.0.jar",
+      "sha256": "f433c446c76fa69aad4c4e86b99ac410102fd6cb43ba36da5225382a2bd443d6",
+      "size": 4549063,
       "required": true,
       "description": "",
       "requires": [
@@ -65,34 +65,34 @@
         "kabulib"
       ],
       "notes": [
-        "街の風景と現代の家具のブロックを 500 個以上足しました。時計の針は PC の時刻に合わせて動きます。照明はいつも点いているようになりました。洗面台と噴水の水の色がおかしかったのを直しました"
+        "ドア・窓・柵・壁・床・屋根と、襖・障子・畳・こたつなどの和風のブロックを 600 個以上足しました。襖や引き違い窓は、押した戸だけが隣に重なって開きます"
       ]
     },
     {
       "id": "kabulib",
       "name": "KabuLib",
-      "fileName": "KabuLib-0.38.0.jar",
-      "version": "0.38.0",
-      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.38.0/KabuLib-0.38.0.jar",
-      "sha256": "3ba62a7b8b3a08d2bdf847654621d9cd23a272f897e504451b75e2463c0cf63a",
-      "size": 391683,
+      "fileName": "KabuLib-0.40.0.jar",
+      "version": "0.40.0",
+      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.40.0/KabuLib-0.40.0.jar",
+      "sha256": "a5a4d2804bcc7a8119cb3cb8c9e7d8ca25c0dfc610f34b3f71250be8115b8f5f",
+      "size": 411626,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "追加されたブロックと乗り物に対応しました。遊び方は変わりません"
+        "追加されたドアと建物のブロックに対応しました。遊び方は変わりません"
       ]
     },
     {
       "id": "kabuvehicle",
       "name": "KabuVehicle",
-      "fileName": "KabuVehicle-0.38.0.jar",
-      "version": "0.38.0",
-      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.38.0/KabuVehicle-0.38.0.jar",
-      "sha256": "f53deeb78b2f14ae7d43243402959929512a9718890ab9c7e166800322981b3f",
-      "size": 707579,
+      "fileName": "KabuVehicle-0.40.0.jar",
+      "version": "0.40.0",
+      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.40.0/KabuVehicle-0.40.0.jar",
+      "sha256": "72d0c13232373a03832a9eaa3037431b40ff7d07dce6c0afe17ab6918f5b6b9d",
+      "size": 968034,
       "required": true,
       "description": "",
       "requires": [
@@ -100,7 +100,7 @@
         "kabulib"
       ],
       "notes": [
-        "バイクとエレベーターを足しました。車のエンジン音とブレーキ音を新しくしました。自動ドアや引き戸が滑らかに開け閉めします。電車とエレベーターのドアは、間に人がいると閉まらず開き直します"
+        "電車・エレベーター・ホームドアのドアの種類を増やしました"
       ]
     },
     {
