@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2027.01.01.2",
+  "packVersion": "2027.01.01.3",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -53,11 +53,11 @@
     {
       "id": "kabublocks",
       "name": "KabuBlocks",
-      "fileName": "KabuBlocks-0.40.0.jar",
-      "version": "0.40.0",
-      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.40.0/KabuBlocks-0.40.0.jar",
-      "sha256": "f433c446c76fa69aad4c4e86b99ac410102fd6cb43ba36da5225382a2bd443d6",
-      "size": 4549063,
+      "fileName": "KabuBlocks-0.40.4.jar",
+      "version": "0.40.4",
+      "url": "https://github.com/Msya-kabunushi/KabuBlocks-Public/releases/download/v0.40.4/KabuBlocks-0.40.4.jar",
+      "sha256": "ffcf1e9ec4a6907d79b436c4c99efceb76bfb7754b1fd76b82addc9ecfcfd5e2",
+      "size": 5529756,
       "required": true,
       "description": "",
       "requires": [
@@ -65,34 +65,34 @@
         "kabulib"
       ],
       "notes": [
-        "ドア・窓・柵・壁・床・屋根と、襖・障子・畳・こたつなどの和風のブロックを 600 個以上足しました。襖や引き違い窓は、押した戸だけが隣に重なって開きます"
+        "建材と畳、額縁・掛け軸・屏風の絵、テレビとパソコンの画面を描き直しました。パソコンや洗濯機などの家電と、壁の三角ライトの見た目が崩れていたのを直しました。パソコンやライトの虹色の点滅をやめて、落ち着いた光にしました"
       ]
     },
     {
       "id": "kabulib",
       "name": "KabuLib",
-      "fileName": "KabuLib-0.40.0.jar",
-      "version": "0.40.0",
-      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.40.0/KabuLib-0.40.0.jar",
-      "sha256": "a5a4d2804bcc7a8119cb3cb8c9e7d8ca25c0dfc610f34b3f71250be8115b8f5f",
-      "size": 411626,
+      "fileName": "KabuLib-0.40.4.jar",
+      "version": "0.40.4",
+      "url": "https://github.com/Msya-kabunushi/KabuLib-Public/releases/download/v0.40.4/KabuLib-0.40.4.jar",
+      "sha256": "a8867e8ac66cfab9f42baf781d5cd696cd344b70ed2b33d5961a4a422c7c87a4",
+      "size": 411622,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "追加されたドアと建物のブロックに対応しました。遊び方は変わりません"
+        "KabuBlocks の新しい見た目に合わせてバージョンをそろえました。遊び方は変わりません"
       ]
     },
     {
       "id": "kabuvehicle",
       "name": "KabuVehicle",
-      "fileName": "KabuVehicle-0.40.0.jar",
-      "version": "0.40.0",
-      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.40.0/KabuVehicle-0.40.0.jar",
-      "sha256": "72d0c13232373a03832a9eaa3037431b40ff7d07dce6c0afe17ab6918f5b6b9d",
-      "size": 968034,
+      "fileName": "KabuVehicle-0.40.4.jar",
+      "version": "0.40.4",
+      "url": "https://github.com/Msya-kabunushi/KabuVehicle-Public/releases/download/v0.40.4/KabuVehicle-0.40.4.jar",
+      "sha256": "1017c63ffb767658c730d1ed34b0757caf2955cdb198cc0ecd577fdda0442946",
+      "size": 968030,
       "required": true,
       "description": "",
       "requires": [
@@ -100,7 +100,7 @@
         "kabulib"
       ],
       "notes": [
-        "電車・エレベーター・ホームドアのドアの種類を増やしました"
+        "KabuBlocks の新しい見た目に合わせてバージョンをそろえました。乗り物は変わりません"
       ]
     },
     {
