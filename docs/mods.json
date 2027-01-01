@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "2027.01.01.3",
+  "packVersion": "2027.01.02.1",
   "minecraft": "1.20.4",
   "fabricLoader": "0.16.10",
   "launcher": {
@@ -158,20 +158,18 @@
     {
       "id": "kabunushiphone",
       "name": "Kabunushi Phone",
-      "fileName": "KabunushiPhone-0.89.0.jar",
-      "version": "0.89.0",
-      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.89.0/KabunushiPhone-0.89.0.jar",
-      "sha256": "435a6eefcbeb14d5792d5cb7310ac251ac91a703828dd46504f2574a0c04b5b8",
-      "size": 567217,
+      "fileName": "KabunushiPhone-0.90.0.jar",
+      "version": "0.90.0",
+      "url": "https://github.com/Msya-kabunushi/KabunushiPhone-Public/releases/download/v0.90.0/KabunushiPhone-0.90.0.jar",
+      "sha256": "e8ad12e32fa26fc6d9ecc8902c5f43dc2706bd618a4f2adcbe6610410361aae2",
+      "size": 567240,
       "required": true,
       "description": "",
       "requires": [
         "fabric-api"
       ],
       "notes": [
-        "採掘ゲームをスマホだけで遊べるようになりました（ツールの強化、エリアの解放、スキルツリー、転生、覚醒、自動採掘、自分の記録）。スキルツリーは地図のように動かして拡大でき、買うときや解放するときは確認が出ます。所持金の表示を整数だけにしました。スマホを開き直したときや手に持っているときも数値がひとりでに新しくなります。エモートの「足を上げる」はなくしました",
-        "ゲームのアプリで、左上の「戻る」を押してもスマホのホームに戻れず、ゲームの画面と一覧を行き来してしまうのを直しました",
-        "カメラの画面が真っ黒になることがあったのを直しました"
+        "DiamondMiner のスキルツリーの間隔を広げて、見やすく・押しやすくしました"
       ]
     },
     {
